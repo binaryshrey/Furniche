@@ -22,6 +22,12 @@ FurNiche AI lets a mover:
 - Check whether they can afford the home, rent versus buy, and what moving in costs
 - Pay the cart from a Capital One sandbox account and read it back in a banking dashboard
 
+## Demo Video
+
+[![Watch the FurNiche AI demo on YouTube](https://img.youtube.com/vi/yEIsvW1ckyI/maxresdefault.jpg)](https://www.youtube.com/watch?v=yEIsvW1ckyI)
+
+▶️ [Watch the demo on YouTube](https://www.youtube.com/watch?v=yEIsvW1ckyI)
+
 ## Key Features
 
 ### Search and Fly-in
